@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Commercial Bank Receipt</title>
+
+<style>
+body {
+    margin: 0;
+    background: #eee;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 700px;
+    margin: 20px auto;
+    background: white;
+    position: relative;
+    padding-bottom: 20px;
+}
+
+/* Header */
+.header {
+    background: #8c0a8c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: relative;
+}
+
+.header img {
+    position: absolute;
+    left: 15px;
+    top: 10px;
+    height: 40px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.header p {
+    margin: 5px 0 0;
+}
+
+/* Top section */
+.top-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    font-size: 13px;
+}
+
+.section {
+    width: 48%;
+}
+
+.section b {
+    display: inline-block;
+    width: 130px;
+}
+
+/* Payment box */
+.payment-box {
+    margin: 10px 15px;
+    border: 2px solid #8c0a8c;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+.payment-title {
+    text-align: center;
+    color: #8c0a8c;
+    font-weight: bold;
+    padding: 8px;
+    border-bottom: 10px solid #ccc;
+}
+
+.row {
+    display: flex;
+    border-bottom: 1px solid #ccc;
+}
+
+.row div {
+    flex: 1;
+    padding: 8px;
+    font-size: 13px;
+}
+
+.row div:first-child {
+    background: #f5f5f5;
+    font-weight: bold;
+}
+
+/* Stamp (center overlay) */
+.stamp {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0.7;
+    width: 120px;
+}
+
+/* Bottom section */
+.bottom-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px;
+}
+
+/* Amount */
+.amount-text {
+    border: 1px solid #aaa;
+    padding: 10px;
+    width: 55%;
+    text-align: center;
+}
+
+/* QR Code */
+.qr {
+    width: 100px;
+    height: 100px;
+}
+
+/* Footer */
+.footer-box {
+    border: 2px solid #8c0a8c;
+    border-radius: 10px;
+    padding: 8px;
+    margin: 10px 15px;
+    color: #8c0a8c;
+    text-align: center;
+}
+
+.footer {
+    text-align: center;
+    font-size: 12px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header with Logo -->
+    <div class="header">
+        <img src="https://is5-ssl.mzstatic.com/image/thumb/Purple125/v4/0b/cd/09/0bcd09dd-1ca7-3797-8975-96298f795981/AppIcon-1x_U007emarketing-85-220-6.png/1024x1024bb.png" alt="Bank Logo">
+        <h1>Commercial Bank of Ethiopia</h1>
+        <p>VAT Invoice / Customer Receipt</p>
+    </div>
+
+    <!-- Top Section -->
+    <div class="top-section">
+        <div class="section">
+            <p><b>Country:</b> Ethiopia</p>
+            <p><b>City:</b> Addis Ababa</p>
+            <p><b>Address:</b> Ras Desta Damtew St. 01</p>
+            <p><b>Postal code:</b> 255</p>
+            <p><b>SWIFT Code:</b> CBETAA</p>
+            <p><b>Email:</b> info@cbe.com.et</p>
+        </div>
+
+        <div class="section">
+            <p><b>Customer Name:</b> ABUBEKER AHMED ASSEN</p>
+            <p><b>Region:</b> Buambua Wuha</p>
+            <p><b>Branch:</b> Dawdo Branch</p>
+            <p><b>VAT Reg Date:</b> 20221007</p>
+        </div>
+    </div>
+
+    <!-- Payment Box -->
+    <div class="payment-box">
+
+        <div class="payment-title">Payment / Transaction Information</div>
+
+        <div class="row"><div>Payer</div><br><div>ABUBEKER AHMED ASSEN</div></div>
+        <div class="row"><div>Account</div><div>1****6399</div></div>
+        <div class="row"><div>Receiver</div><div>MIKIYAS TADESSE GERENSA</div></div>
+        <div class="row"><div>Account</div><div>0****3001</div></div>
+        <div class="row"><div>Payment Date & Time</div><div>4/04/2026, 9:41 PM</div></div>
+        <div class="row"><div>Reference No.</div><div>FT26089V1FXX</div></div>
+        <div class="row"><div>Transferred Amount</div><div>10,000.00 ETB</div></div>
+        <div class="row"><div>Commission</div><div>0.00 ETB</div></div>
+        <div class="row"><div>Total Amount</div><div>10,000.00 ETB</div></div>
+
+        <!-- Stamp -->
+        <img src="stamp.png" class="stamp" alt="Stamp">
+
+    </div>
+
+    <!-- Bottom Section -->
+    <div class="bottom-section">
+    <p>Amount in words</p>
+        <div class="amount-text">
+            ETB Ten thousand & Zero cents
+        </div>
+
+        <!-- QR Code -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmWUTqAhTw20Z-XS0LRKM2CzjKetp93S9CYPoQdaHUdw&s" class="qr" alt="QR Code">
+    </div>
+
+    <!-- Footer -->
+    <div class="footer-box">
+        The Bank you can always rely on.
+    </div>
+
+    <div class="footer">
+        © 2026 Commercial Bank of Ethiopia. All rights reserved.
+    </div>
+
+</div>
+
+</body>
+</html>
